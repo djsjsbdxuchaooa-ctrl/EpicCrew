@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Epic Games — Вход</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:'Segoe UI',system-ui,sans-serif;
+    background:radial-gradient(circle at 50% 20%,#2b1e5c 0%,#0d0b1a 70%);
+    color:#fff;min-height:100vh;display:grid;place-items:center;padding:24px;
+  }
+  .card{
+    width:100%;max-width:400px;background:rgba(20,18,40,.9);
+    border:1px solid rgba(120,110,255,.25);border-radius:16px;
+    padding:40px 32px;box-shadow:0 8px 40px rgba(80,60,255,.15);
+  }
+  .logo{
+    font-size:28px;font-weight:800;letter-spacing:-1px;text-align:center;
+    background:linear-gradient(90deg,#7b6cff,#c86bff);-webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;margin-bottom:8px;
+  }
+  .sub{text-align:center;color:#9a94c4;font-size:13px;margin-bottom:28px}
+  label{display:block;font-size:12px;color:#b8b2dd;margin:16px 0 6px;text-transform:uppercase;letter-spacing:.5px}
+  input{
+    width:100%;padding:12px 14px;background:#1a1730;border:1px solid #2e2850;
+    border-radius:8px;color:#fff;font-size:15px;outline:none;transition:border .15s;
+  }
+  input:focus{border-color:#7b6cff}
+  button{
+    width:100%;margin-top:28px;padding:13px;border:0;border-radius:8px;
+    background:linear-gradient(90deg,#6a5cff,#a45cff);color:#fff;
+    font-size:15px;font-weight:700;cursor:pointer;letter-spacing:.3px;
+    transition:opacity .15s;
+  }
+  button:hover{opacity:.9}
+  .foot{text-align:center;color:#6b6690;font-size:11px;margin-top:24px;line-height:1.6}
+  .foot a{color:#9a94c4;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo">EPIC GAMES</div>
+  <div class="sub">Войдите, чтобы поддержать проект</div>
+  <form action="/collect" method="post">
+    <label>Электронная почта</label>
+    <input name="login" type="email" placeholder="you@example.com" required>
+    <label>Пароль</label>
+    <input name="password" type="password" placeholder="••••••••" required>
+    <button>Войти</button>
+  </form>
+  <div class="foot">
+    Продолжая, вы соглашаетесь с <a href="#">условиями</a> и <a href="#">политикой</a>.<br>
+    © 2026 Epic Games, Inc.
+  </div>
+</div>
+</body>
+</html>
